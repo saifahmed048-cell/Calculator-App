@@ -3,14 +3,14 @@
 ## What I struggled with -
 
 * How to convert string operators to real operators and push it inside array for calculation. After googling, found the fix = we don't do the conversion, we make an object where each operator is a key and its function is the value, then call the right function where needed, eg -
-* const obj = {         // obj["+"] will allow to access the function which do addition
-    "+": (a, b) => a + b,
-    "-": (a, b) => a - b,
-    "x": (a, b) => a * b,
-    "/": (a, b) => a / b
-   }
+    - const obj = {         // obj["+"] will allow to access the function which do addition
+    - "+": (a, b) => a + b,
+    - "-": (a, b) => a - b,
+    - "x": (a, b) => a * b,
+    - "/": (a, b) => a / b
+    - }
 
-* Deleting. It was very difficult to keep, number being typed, number array and display screen in sync, and i needed help here.
+* Deleting. It was very difficult for me to keep, number being typed, number array and display screen in sync.
 
 
 
