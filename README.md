@@ -55,12 +55,12 @@
 
 
 
-  ## Features which will be added later -
+## Features which will be added later -
 
-  * Continue calculating from the last answer
-  * Allow negative numbers, like -5 + 3 and 5 x -3
-  * Limit input to 15 digits, because JavaScript loses accuracy after that
-  * Keyboard Support and saving theme in local storage
+* Continue calculating from the last answer
+* Allow negative numbers, like -5 + 3 and 5 x -3
+* Limit input to 15 digits, because JavaScript loses accuracy after that
+* Keyboard Support and saving theme in local storage
 
 
 
