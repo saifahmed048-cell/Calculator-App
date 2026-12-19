@@ -21,7 +21,7 @@
 * Function can be stored as a value inside an object.
 * Logic of shrinking the array with splice after each step. First calculate "x" and "/", then "+" and "-" (BODMAS rule).
 * How to keep display screen and user input in sync.
-* How to test edge cases. eg
+* How to test edge cases. eg -
     - an operator pressed before any number.
     - multiple operators pressed in a row.
     - dividing by 0.
