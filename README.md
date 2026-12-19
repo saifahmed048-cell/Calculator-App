@@ -21,8 +21,8 @@
 * Function can be stored as a value inside an object.
 * Logic of shrinking the array with splice after each step. First calculate "x" and "/", then "+" and "-" (BODMAS rule).
 * How to keep display screen and user input in sync.
-* How to test edge cases.
-  eg- an operator pressed before any number.
+* How to test edge cases. eg
+    - an operator pressed before any number.
     - multiple operators pressed in a row.
     - dividing by 0.
 
@@ -47,7 +47,7 @@
 * Bad Input
   - 0 / 0 =	Invalid Format
   - 0 - 5 / 0 =	Invalid Format
-  - + as the first key = Nothing happens
+  - "+" as the first key = Nothing happens
   - 5 + x 3= 15 (Second operator replaces the first)
   - 5+ then =	Nothing happens
 
