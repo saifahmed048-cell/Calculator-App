@@ -2,8 +2,7 @@
 
 ## What I struggled with -
 
-* How to convert string operators to real operators and push it inside array for calculation.
- - After googling, found the fix = we don't do the conversion, we make an object where each operator is a key and its function is the value, then call the right function where needed 
+* How to convert string operators to real operators and push it inside array for calculation. After googling, found the fix = we don't do the conversion, we make an object where each operator is a key and its function is the value, then call the right function where needed 
  eg - const obj = {         // obj["+"] will allow to access the function which do addition
     "+": (a, b) => a + b,
     "-": (a, b) => a - b,
