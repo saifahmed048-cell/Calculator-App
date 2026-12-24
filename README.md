@@ -1,6 +1,6 @@
 # Calculator App 
 
-## What I struggled with -
+## Struggled with -
 
 * How to convert string operators to real operators and push it inside array for calculation. After googling, found the fix = we don't do the conversion, we make an object where each operator is a key and its function is the value, then call the right function where needed, eg -
     - const obj = {         // obj["+"] will allow to access the function which do addition
@@ -16,7 +16,7 @@
 
 
 
-## What I leanred -
+## Leanred -
 
 * Function can be stored as a value inside an object.
 * Logic of shrinking the array with splice after each step. First calculate "x" and "/", then "+" and "-" (BODMAS rule).
