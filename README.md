@@ -16,7 +16,7 @@
 
 
 
-## Leanred -
+## Learned -
 
 * Function can be stored as a value inside an object.
 * Logic of shrinking the array with splice after each step. First calculate "x" and "/", then "+" and "-" (BODMAS rule).
